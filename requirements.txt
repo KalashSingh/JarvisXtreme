@@ -1,0 +1,19 @@
+# JARVIS_XTREME/requirement.txt
+
+# Voice & Audio Processing
+SpeechRecognition
+pyaudio            # Microphone input ke liye (portaudio zaroori hai)
+pyttsx3            # Offline Text-to-Speech (Awaaz output)
+
+# AI Brain
+openai             # Conversational intelligence aur contextual memory ke liye
+
+# Data Analysis (ML part)
+pandas             # Data analysis aur handling ke liye
+matplotlib         # Data visualization aur plotting ke liye
+
+# System & OS Automation (macOS specific)
+pyobjc             # AppleScript aur system functions ko run karne ke liye
+
+# Database Integration
+mysql-connector-python # MySQL database se connect karne ke liye
